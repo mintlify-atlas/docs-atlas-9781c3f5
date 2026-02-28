@@ -1,0 +1,141 @@
+{
+  "projectType": "saas",
+  "projectName": "SigNoz",
+  "projectDescription": "Open-source observability platform with logs, traces, and metrics in a single application.",
+  "theme": "aspen",
+  "primaryColor": "#6366F1",
+  "lightColor": "#818CF8",
+  "darkColor": "#4F46E5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "why-signoz",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "pages": [
+              "getting-started/quickstart",
+              "getting-started/cloud",
+              "getting-started/first-dashboard"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/apm",
+              "features/distributed-tracing",
+              "features/logs-management",
+              "features/metrics",
+              "features/dashboards",
+              "features/alerts",
+              "features/exceptions",
+              "features/llm-observability"
+            ]
+          },
+          {
+            "group": "Instrumentation",
+            "pages": [
+              "instrumentation/overview",
+              "instrumentation/java",
+              "instrumentation/python",
+              "instrumentation/nodejs",
+              "instrumentation/go",
+              "instrumentation/dotnet",
+              "instrumentation/ruby",
+              "instrumentation/php"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/opentelemetry",
+              "configuration/collectors",
+              "configuration/query-builder",
+              "configuration/alerting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Self-Hosting",
+        "groups": [
+          {
+            "group": "Installation",
+            "pages": [
+              "self-hosting/installation-overview",
+              "self-hosting/docker",
+              "self-hosting/kubernetes",
+              "self-hosting/docker-swarm"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "self-hosting/architecture-overview",
+              "self-hosting/components",
+              "self-hosting/clickhouse",
+              "self-hosting/storage"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "self-hosting/upgrade",
+              "self-hosting/monitoring",
+              "self-hosting/troubleshooting",
+              "self-hosting/security"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "API Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/query",
+              "api/alerts",
+              "api/dashboards",
+              "api/metrics"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Application Performance Monitoring (APM)",
+    "Distributed Tracing",
+    "Logs Management",
+    "Metrics and Dashboards",
+    "Alerts and Notifications",
+    "Exceptions Monitoring",
+    "LLM Observability",
+    "OpenTelemetry Native"
+  ],
+  "publicApiSurface": [
+    "Query Service API",
+    "Alert Manager API",
+    "Dashboard API",
+    "Metrics Query Builder",
+    "Logs Query API",
+    "Traces API",
+    "OpenTelemetry Collector Endpoints"
+  ]
+}
